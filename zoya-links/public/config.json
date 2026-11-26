@@ -53,6 +53,22 @@
     "moreLabel": "All on Spotify",
     "moreUrl": "https://open.spotify.com/artist/5eqThkuR9VjiLuYfzESTp7",
     "items": [
+       {
+        "title": "Alive Again",
+        "type": "single",
+        "date": "2026-11-27",
+        "image": "/images/releases/Alive-again.jpg",
+        "links": {
+          "spotify": "https://open.spotify.com/album/5XXZKyjui7UvS9t8PAPPSw",
+          "apple": "https://music.apple.com/us/album/alive-again-single/6832736087",
+          "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lR1W0ZkgguJfOyRUwDCvfNKLnt0uXoILw",
+          "youtube": "",
+          "beatport": "",
+          "soundcloud": "https://soundcloud.com/zoyasmusic/zoya-alive-again",
+          "deezer": "https://www.deezer.com/en/album/1142737501",
+          "tidal": "https://tidal.com/album/577446535"
+        }
+      },
       {
         "title": "Fading Light",
         "type": "single",
